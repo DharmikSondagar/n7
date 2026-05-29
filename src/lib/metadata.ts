@@ -4,18 +4,34 @@ import { env } from "@/lib/env";
 import { tokens } from "@/theme/tokens";
 
 const APP_NAME = env.app.name;
+const APP_TAGLINE = "The new foundation of modern banking";
 
 export const siteMetadata: Metadata = {
   metadataBase: new URL(env.app.url),
   applicationName: APP_NAME,
   title: {
-    default: `${APP_NAME} — Speech practice`,
+    default: `${APP_NAME} — ${APP_TAGLINE}`,
     template: `%s · ${APP_NAME}`,
   },
   description: env.app.description,
-  keywords: ["speech therapy", "PWA", "language learning", "pronunciation"],
+  keywords: [
+    "N7",
+    "digital banking",
+    "core banking",
+    "fintech",
+    "financial services",
+    "banking innovation",
+    "API banking",
+    "loan management",
+    "operational excellence",
+    "customer experience",
+  ],
   authors: [{ name: APP_NAME }],
   creator: APP_NAME,
+  icons: {
+    icon: "/icons/icon.svg",
+    apple: "/icons/icon.svg",
+  },
   formatDetection: { telephone: false, email: false, address: false },
   appleWebApp: {
     capable: true,
@@ -26,12 +42,12 @@ export const siteMetadata: Metadata = {
     type: "website",
     locale: "en_US",
     siteName: APP_NAME,
-    title: APP_NAME,
+    title: `${APP_NAME} — ${APP_TAGLINE}`,
     description: env.app.description,
   },
   twitter: {
     card: "summary_large_image",
-    title: APP_NAME,
+    title: `${APP_NAME} — ${APP_TAGLINE}`,
     description: env.app.description,
   },
   robots: {

@@ -1,10 +1,3 @@
-function requireEnv(name: string, value: string | undefined): string {
-  if (!value) {
-    throw new Error(`Missing required environment variable: ${name}`);
-  }
-  return value;
-}
-
 const appUrl = process.env.NEXT_PUBLIC_APP_URL ?? "http://localhost:3000";
 
 export const env = {
@@ -15,7 +8,7 @@ export const env = {
     name: process.env.NEXT_PUBLIC_APP_NAME ?? "N7",
     description:
       process.env.NEXT_PUBLIC_APP_DESCRIPTION ??
-      "Speech therapy practice — calm, guided lessons on any device.",
+      "We drive innovation and growth, provide seamless customer experience and operational excellence.",
     url: appUrl,
   },
   server: {
