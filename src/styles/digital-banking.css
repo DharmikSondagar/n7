@@ -1,0 +1,126 @@
+@layer components {
+  .digital-banking-section {
+    background-color: #e9f4f9;
+  }
+
+  .digital-banking-btn-primary {
+    background: linear-gradient(141.82deg, #00b4fd 5.68%, #003ace 86.98%) !important;
+    box-shadow: none !important;
+    text-transform: uppercase;
+  }
+
+  .digital-banking-btn-primary:hover {
+    box-shadow: 0 10px 28px -8px rgba(0, 180, 253, 0.45) !important;
+  }
+
+  .digital-banking-btn-outline {
+    background: transparent !important;
+    border: 1px solid #e9f4f9 !important;
+    color: #e9f4f9 !important;
+    text-transform: uppercase;
+  }
+
+  .digital-banking-btn-outline:hover {
+    background: rgba(233, 244, 249, 0.08) !important;
+  }
+
+  .digital-banking-learn-more {
+    background: linear-gradient(95.48deg, #00b4fd -79.76%, #003ace 91.37%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .digital-banking-cta-card {
+    background: linear-gradient(99.21deg, #031e2a -12.22%, #000d12 59.26%);
+  }
+
+  .digital-banking-bg {
+    position: absolute;
+    pointer-events: none;
+    height: auto;
+    max-width: none;
+  }
+
+  .digital-banking-bg-ellipse {
+    /* left: -53%; */
+    top: 17%;
+    width: 34%;
+  }
+
+  .digital-banking-bg-n7 {
+    left: 19.24%;
+    top: 2.8%;
+    /* top: -2.52%; */
+    width: 50.67%;
+  }
+
+  .digital-banking-cta-stack {
+    position: relative;
+  }
+
+  .digital-banking-bg-7 {
+    right: -1.25rem;
+    bottom: 0;
+    width: 25.35%;
+    z-index: 2;
+  }
+
+  @media (min-width: 640px) {
+    .digital-banking-bg-7 {
+      right: -2rem;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .digital-banking-bg-7 {
+      right: -3rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .digital-banking-bg-7 {
+      right: -4rem;
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .digital-banking-bg-7 {
+      right: -5rem;
+    }
+  }
+
+  .digital-banking-cta-bg-n7 {
+    position: absolute;
+    pointer-events: none;
+    right: 0;
+    top: 0;
+    width: 49%;
+    height: auto;
+    max-width: none;
+  }
+
+  @media (max-width: 1023px) {
+    .digital-banking-bg-ellipse {
+      width: 36%;
+    }
+
+    .digital-banking-bg-n7 {
+      left: 5%;
+      width: 70%;
+      opacity: 0.5;
+    }
+
+    .digital-banking-bg-7 {
+      left: auto;
+      width: 40%;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .digital-banking-btn-primary:hover,
+    .digital-banking-btn-outline:hover {
+      transform: none;
+    }
+  }
+}
