@@ -12,10 +12,10 @@ export default function WhatYouWillGetSection() {
     <section className="relative overflow-hidden bg-[#020B14] mx-auto max-w-[1440px]">
       <div className="absolute right-[-180px] top-1/2 h-[500px] w-[500px] -translate-y-1/2 rounded-full bg-[#003ACE]/30 blur-[140px]" />
 
-      <div className="relative mx-auto max-w-[1440px] md:pr-10 xl:pr-20 pb-6 sm:py-14 lg:py-20">
+      <div className="relative mx-auto max-w-[1440px] md:pr-10 xl:pr-0 pb-6 sm:py-14 lg:py-20">
         <div className="flex flex-col md:grid md:grid-cols-2 items-center gap-10 md:gap-10 lg:gap-20">
           <div className="relative w-full justify-start items-center select-none hidden md:block">
-            <div className="relative w-full max-w-[651px] right-0 sm:right-25 md:right-10 lg:right-15 xl:right-25">
+            <div className="relative w-full max-w-[651px] right-0 sm:right-25 md:right-10 lg:right-15 xl:right-0">
               <div className="relative overflow-hidden bg-linear-to-b">
                 <div className="w-full h-auto flex items-center justify-end">
                   <Image
@@ -24,7 +24,7 @@ export default function WhatYouWillGetSection() {
                     width={651}
                     height={461}
                     priority
-                    className="w-full h-auto object-contain object-right max-h-[461px]"
+                    className="w-full h-auto object-right max-h-[461px]"
                   />
                 </div>
               </div>

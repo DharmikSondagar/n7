@@ -55,13 +55,13 @@ export function HeroTrustedBy({ className }: HeroTrustedByProps) {
   return (
     <section
       aria-label="Trusted by leading companies"
-      className={cn("mt-12 md:mt-16 lg:mt-20", className)}
+      className={cn("mt-12 md:mt-16 lg:mt-28", className)}
     >
       <p className="font-heading text-[0.65rem] font-medium uppercase tracking-[0.12em] text-white/45 sm:text-xs">
         Trusted By:
       </p>
 
-      <ul className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-4 sm:gap-x-8 md:gap-x-4.5 lg:gap-x-4.5">
+      <ul className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-4 sm:gap-x-8 md:gap-x-4 lg:gap-x-4">
         {Brands.map((brand) => (
           <TrustedLogo key={brand.name}>
             <img src={brand.logo} alt={brand.name} className="" />

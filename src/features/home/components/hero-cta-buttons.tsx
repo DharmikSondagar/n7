@@ -20,8 +20,8 @@ export function HeroCtaButtons({ className }: HeroCtaButtonsProps) {
         data-transition="all"
         sx={{
           fontFamily: FONT_CHIVO_MONO,
-          width: 210,
-          height: 48,
+          width: { xs: "100%", sm: 210 },
+          height: { xs: 38, sm: 48 },
           fontSize: 15,
           fontWeight: 400,
           borderRadius: "10px",
@@ -35,8 +35,8 @@ export function HeroCtaButtons({ className }: HeroCtaButtonsProps) {
         data-transition="all"
         sx={{
           fontFamily: FONT_CHIVO_MONO,
-          width: 210,
-          height: 48,
+          width: { xs: "100%", sm: 210 },
+          height: { xs: 38, sm: 48 },
           fontSize: 15,
           fontWeight: 400,
           borderRadius: "10px",

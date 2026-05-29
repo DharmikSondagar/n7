@@ -64,7 +64,7 @@ export default function Navbar() {
 
             <button
               type="button"
-              className="font-heading hidden rounded-[6px] border border-custom-white px-3 py-[5px] text-xs uppercase text-custom-white transition-all duration-300 hover:bg-custom-white hover:text-secondary sm:inline-flex sm:min-w-[140px] lg:min-w-[161px] lg:justify-center"
+              className="font-heading hidden rounded-[6px] border border-custom-white px-3 py-[5px] text-xs uppercase text-custom-white transition-all duration-300 hover:bg-custom-white hover:text-secondary sm:inline-flex justify-center sm:min-w-[140px] lg:min-w-[161px] lg:justify-center cursor-pointer"
             >
               Request Demo
             </button>

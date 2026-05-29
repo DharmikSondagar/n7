@@ -36,7 +36,7 @@ export default function SolutionCard({
       </h3>
 
       {/* Description */}
-      <p className="mt-8 max-w-[320px] text-[16px] leading-[1.8] text-[#E9F4F9]">
+      <p className="mt-8 max-w-[320px] text-[16px] leading-[1.4] text-[#E9F4F9] opacity-70">
         {description}
       </p>
 

@@ -20,7 +20,7 @@ export default async function Icon() {
         justifyContent: "center",
       }}
     >
-      <img src={iconSrc} width={32} height={32} alt="ic" />
+      <img src={iconSrc} width={32} height={32} alt="" />
     </div>,
     { ...size },
   );

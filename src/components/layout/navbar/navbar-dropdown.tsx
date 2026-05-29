@@ -54,7 +54,7 @@ export function NavbarDropdown({ label, items, align = "left" }: NavbarDropdownP
         aria-haspopup="menu"
         aria-controls={menuId}
         onClick={() => setOpen((current) => !current)}
-        className="font-heading flex items-center gap-0.5 text-xs uppercase text-custom-white transition-opacity hover:opacity-80"
+        className="font-heading flex items-center gap-0.5 text-xs uppercase text-custom-white transition-opacity hover:opacity-80 cursor-pointer"
       >
         {label}
         <KeyboardArrowDownIcon

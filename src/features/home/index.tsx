@@ -19,11 +19,11 @@ export default function HomePageView() {
     <div className="min-h-screen bg-[#01080e]">
       <Navbar />
       <HeroSection />
-      <MarqueeSection />
       <SolutionsSection />
       <CoreBankingSection />
       <WhatYouWillGetSection />
       <PaperlessCB7Section />
+      <MarqueeSection />
       <DigitalBankingSection />
       <CaseStudiesSection />
       <PaperlessCtaSection />

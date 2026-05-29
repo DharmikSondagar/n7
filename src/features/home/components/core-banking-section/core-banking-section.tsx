@@ -26,7 +26,7 @@ export default function CoreBankingSection() {
         />
       </div>
 
-      <div className="relative w-full pl-5 sm:pl-8 md:pl-12 py-10 lg:py-[80px]">
+      <div className="relative w-full pl-5 sm:pl-8 md:pl-20 py-10 lg:py-[80px]">
         <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-10 lg:gap-20">
           <div className="pr-6 order-2 md:order-1 md:pr-10">
             <h1 className="text-white text-3xl md:text-3xl lg:text-4xl xl:text-[53px] font-medium leading-tight">
@@ -76,7 +76,7 @@ export default function CoreBankingSection() {
           </div>
 
           <div className="relative w-full order-1 md:order-2 justify-end items-center select-none hidden md:block">
-            <div className="relative w-full max-w-[651px] lg:left-10 xl:left-20">
+            <div className="relative w-full max-w-[651px] lg:left-10 xl:left-0">
               <div className="relative overflow-hidden bg-linear-to-b">
                 <div className="w-full h-auto flex items-center justify-end">
                   <Image
@@ -85,7 +85,7 @@ export default function CoreBankingSection() {
                     width={651}
                     height={461}
                     priority
-                    className="w-full h-auto object-contain object-right max-h-[461px]"
+                    className="w-full h-auto object-right max-h-[461px]"
                   />
                 </div>
               </div>
